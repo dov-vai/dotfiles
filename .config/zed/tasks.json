@@ -1,0 +1,15 @@
+[
+  {
+    "label": "live_grep",
+    "command": "zed \"$(tv text --exact --preview-size 60 --keybindings 'enter=\"confirm_selection\"')\"",
+    "hide": "always",
+    "allow_concurrent_runs": false,
+    "use_new_terminal": true,
+    "shell": {
+      "with_arguments": {
+        "program": "sh",
+        "args": ["--norc", "--noprofile"],
+      },
+    },
+  },
+]
